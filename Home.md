@@ -1,6 +1,6 @@
 Precision Oncology Treatment and Trial Recommender (POTTR) is a Perl-based clinical decision-support system (CDSS) for recommending  treatment for patients with advanced cancers based on  results of tumour molecular profiling.
 
-POTTR integrates results of genomic testing and produce evidence-based recommendations based on molecular alterations. The tool (1) ranks potential therapies based on a selected evidence tiering (level of evidence) system, (2) predicts drug sensitivity/resistance, taking into account all available evidence and variant interactions, and (3) preferentially selects and ranks therapies and selects clinical trials based on biomarker-matched evidence for a given tiering system.
+POTTR integrates patient's genomic testing results to produce evidence-based recommendations. Based on molecular alterations, the tool (1) ranks potential therapies based on a selected evidence tiering (level of evidence) system, (2) predicts drug sensitivity/resistance, taking into account all available evidence and variant interactions, and (3) preferentially selects and ranks therapies and selects clinical trials based on biomarker-matched evidence for a given tiering system.
 
 As an expert system, POTTR needs a number of ontologies and knowledge bases to operate. Prior to use, POTTR should be configured (see CONFIGURATION section of [POTTR Usage]).
 
