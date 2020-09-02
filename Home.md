@@ -6,7 +6,7 @@ As an expert system, POTTR needs a number of ontologies and knowledge bases to o
 
 By default, POTTR does not implement a bioinformatics module for determining pathogenicity of individual variants. The oncogenicity of variants should be determined prior to using this CDSS tool. In addition, POTTR is yet capable of handling clinical variables, apart from limited histology type determination (full clinical interpretation will be implemented in future versions).
 
-Internally, POTTR is built upon a customised expert system shell to handle precision oncology encoded by production rules. The core reasoning mechanisms include a inference tracking system, forming the basis of evidence grading assessments.
+Internally, POTTR is built upon a customised expert system shell to handle precision oncology encoded by production rules. The core reasoning mechanisms include an inference tracking engine, forming the basis of how clinical evidence are assessed.
 
 See also:
 * [[POTTR Usage]]
