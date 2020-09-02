@@ -358,7 +358,7 @@ For debugging, use \`\`-v'' switch to examine the rules activated and facts at e
 
 Specialist knowledge in oncology is constantly evolving. Making treatment recommendations  
 for cancer patients requires  careful evaluation  of clinical situations in its entirety.  
-Results produced by POTTR is  STRICTLY FOR RESEARCH USE ONLY  and  CANNNOT SUBSITUTE  for 
+Results produced by POTTR are STRICTLY FOR RESEARCH USE ONLY and CANNNOT SUBSITUTE for 
 professional oncology advice. Using POTTR is WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND. 
 Inappropriate use of this software may lead to harm.
 
