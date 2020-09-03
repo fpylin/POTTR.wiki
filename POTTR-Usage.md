@@ -364,9 +364,7 @@ Inappropriate use of this software may lead to harm.
 
 # AUTHOR
 
-For bug fixes, please contact: Dr. Frank Lin, MBChB, PhD, FRACP (f dot lin at garvan dot org 
-dot au). Kinghorn Centre for Clinical Genomics, Garvan Institute of Medical Research, 
-Sydney, Australia.
+For bug fixes, please contact [[https://www.garvan.org.au/people/fralin|Frank Lin]].
 
 # COPYRIGHT AND LICENSE
 
