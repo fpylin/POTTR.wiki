@@ -350,10 +350,6 @@ Returns 0 on success, non-zero if error
 
 For debugging, use \`\`-v'' switch to examine the rules activated and facts at each iteration.
 
-# EXAMPLES
-
-# CITING POTTR
-
 # DISCLAIMER AND WARNINGS
 
 Specialist knowledge in oncology is constantly evolving. Making treatment recommendations  
@@ -364,7 +360,7 @@ Inappropriate use of this software may lead to harm.
 
 # AUTHOR
 
-For bug fixes, please contact [[Frank Lin|https://www.garvan.org.au/people/fralin]].
+For bug fixes, please contact me at the [[Garvan website|https://www.garvan.org.au/people/fralin]].
 
 # COPYRIGHT AND LICENSE
 
