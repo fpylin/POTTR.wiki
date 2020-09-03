@@ -364,7 +364,7 @@ Inappropriate use of this software may lead to harm.
 
 # AUTHOR
 
-For bug fixes, please contact [[https://www.garvan.org.au/people/fralin|Frank Lin]].
+For bug fixes, please contact [[Frank Lin|https://www.garvan.org.au/people/fralin]].
 
 # COPYRIGHT AND LICENSE
 
