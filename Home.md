@@ -13,9 +13,9 @@ POTTR integrates patient's genomic testing results to produce evidence-based rec
 
 # What is required to run POTTR?
 
-POTTR runs on UNIX-like systems where Perl 5 is installed.
+POTTR runs on an UNIX-like system where Perl5 is installed.
 
-As an expert system, POTTR needs a number of ontologies and knowledge bases to operate.
+As an expert system, POTTR requires a number of ontologies and knowledge bases to operate.
 Before use, POTTR needs to be properly be configured (see CONFIGURATION section of [[POTTR Usage]]).
 
 Note, POTTR does not implement a bioinformatics module to determine pathogenicity of individual variants by default.
