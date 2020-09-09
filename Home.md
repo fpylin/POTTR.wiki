@@ -37,7 +37,7 @@ Internally, POTTR is built on a purpose-built expert-system shell, using product
 
 Version 0.92 - 3 September 2020
 
-# Who wrote POTTR?
+# Bugs
 
 For bug fixes please contact [[me|https://www.garvan.org.au/people/fralin]].
 
