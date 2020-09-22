@@ -4,15 +4,15 @@ pottr - Precision Oncology Therapy and Trial Recommender
 
 # SYNOPSIS
 
-    pottr [options] [catype:``cancer-type''] [molecular_alterations]
+    ./pottr.pl [options] [catype:``cancer-type''] [molecular_alterations]
 
 For example:
 
-    pottr [options] 'catype:Breast Cancer' 'ESR1:protein_expression' 'TP53:R175H'
-    pottr [options] 'catype:Colorectal Cancer' 'BRAF:V600E' 'TP53:R175H'
-    pottr [options] 'catype:Non-small cell lung cancer' 'EGFR:L858R' 'EGFR:T790M'
+    ./pottr.pl [options] 'catype:Breast Cancer' 'ESR1:protein_expression' 'TP53:R175H'
+    ./pottr.pl [options] 'catype:Colorectal Cancer' 'BRAF:V600E' 'TP53:R175H'
+    ./pottr.pl [options] 'catype:Non-small cell lung cancer' 'EGFR:L858R' 'EGFR:T790M'
      
-    pottr [options]  # Reads cancer type (catype:) and molecular alterations from STDIN
+    ./pottr.pl [options]  # Reads cancer type (catype:) and molecular alterations from STDIN
 
 # OPTIONS
 
