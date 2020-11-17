@@ -43,7 +43,7 @@ For bug fixes please contact [[me|https://www.garvan.org.au/people/fralin]].
 
 # References
 
-Lin F. Design and implementation of an intelligent framework for supporting evidence-based treatment recommendations in precision oncology (technical report). bioRxiv 2020; doi:10.1101/2020.11.15.383448v1 [[https://www.biorxiv.org/content/10.1101/2020.11.15.383448v1]]
+Lin F. Design and implementation of an intelligent framework for supporting evidence-based treatment recommendations in precision oncology (technical report). bioRxiv 2020; doi:[[10.1101/2020.11.15.383448v1|https://www.biorxiv.org/content/10.1101/2020.11.15.383448v1]]
 
 # Disclaimer 
 
