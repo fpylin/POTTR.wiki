@@ -35,7 +35,7 @@ Internally, POTTR is built on a purpose-built expert-system shell, using product
 
 # What is the current version of POTTR?
 
-Version 0.93 - 14 September 2020
+Version 0.95 - 24 December 2021
 
 # Bugs
 
